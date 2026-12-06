@@ -1,0 +1,15 @@
+{
+  "name": "@velutinous/changelogger",
+  "version": "0.1.0",
+  "description": "Build a Keep a Changelog section from your git history — a Claude Code skill + CLI.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Luca",
+  "homepage": "https://github.com/velutinous/changelogger",
+  "repository": { "type": "git", "url": "https://github.com/velutinous/changelogger.git" },
+  "bin": { "changelogger": "scripts/changelogger.mjs" },
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["claude-code", "skill", "changelog", "release-notes", "conventional-commits"],
+  "files": ["lib", "scripts", "skills", "commands", ".claude-plugin"]
+}
