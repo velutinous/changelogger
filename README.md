@@ -19,11 +19,13 @@ $ changelogger --all --version 1.0.0
 ## Install
 
 ```
-/plugin marketplace add velutinous/changelogger
+/plugin marketplace add velutinous/claude-plugins
 /plugin install changelogger@velutinous
 ```
 
-Then ask Claude to "write the changelog", or run `/changelog`.
+The first line adds [one marketplace](https://github.com/velutinous/claude-plugins) that holds all of my Claude Code plugins; you only need it once.
+
+Then ask Claude to "write the changelog", or run `/changelogger:changelog`.
 
 ## How it works
 
@@ -43,13 +45,20 @@ Any commit marked breaking (`feat!:` or a `BREAKING CHANGE:` footer) is collecte
 
 The helper **reads git history only** — it never edits files or creates tags.
 
-## The `/changelog` command and CLI
+## The `/changelogger:changelog` command and CLI
 
 ```
-/changelog                      # changes since the last tag
-/changelog --all --version 1.0.0
-changelogger --range v1.0.0..HEAD
-changelogger --json             # machine-readable
+/changelogger:changelog                      # changes since the last tag
+/changelogger:changelog --all --version 1.0.0
+```
+
+A plugin's command carries the plugin's name as a prefix; typing `/changelog` finds it in the menu.
+
+The same helper runs from a shell, with nothing to install:
+
+```
+npx -y github:velutinous/changelogger --range v1.0.0..HEAD
+npx -y github:velutinous/changelogger --json             # machine-readable
 ```
 
 Options: `--all`, `--range A..B`, `--version V`, `--date YYYY-MM-DD`, `--hashes`, `--include-other`.

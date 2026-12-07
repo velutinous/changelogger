@@ -1,8 +1,20 @@
 {
   "name": "changelogger",
   "description": "Turn your git commits since the last release into a grouped, Keep a Changelog-style section (Added / Changed / Fixed / Breaking), ready for CHANGELOG.md or release notes.",
-  "version": "0.1.0",
-  "author": { "name": "Luca" },
+  "version": "0.1.1",
+  "author": {
+    "name": "Luca"
+  },
   "homepage": "https://github.com/velutinous/changelogger",
-  "keywords": ["changelog", "release-notes", "conventional-commits", "keep-a-changelog", "git", "developer-tools"]
+  "keywords": [
+    "changelog",
+    "release-notes",
+    "conventional-commits",
+    "keep-a-changelog",
+    "git",
+    "developer-tools"
+  ],
+  "network": {
+    "hosts": []
+  }
 }

@@ -1,6 +1,7 @@
 ---
 name: changelogger
 description: Use when writing a changelog entry or release notes. Turns the git commits since the last release into a grouped, Keep a Changelog-style section (Added / Changed / Fixed / Breaking), ready to drop into CHANGELOG.md.
+allowed-tools: Bash(node "${CLAUDE_PLUGIN_ROOT}/scripts/changelogger.mjs" *)
 ---
 
 # changelogger

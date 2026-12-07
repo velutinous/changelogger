@@ -1,6 +1,6 @@
 {
   "name": "@velutinous/changelogger",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Build a Keep a Changelog section from your git history — a Claude Code skill + CLI.",
   "type": "module",
   "license": "MIT",

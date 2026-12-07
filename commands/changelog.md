@@ -1,11 +1,12 @@
 ---
 description: Generate a changelog section from the commits since the last release
 argument-hint: "[--all | --range A..B] [--version V]"
+allowed-tools: Bash(node "${CLAUDE_PLUGIN_ROOT}/scripts/changelogger.mjs" *)
 ---
 
 Generate a changelog section from git history.
 
-!`node "${CLAUDE_PLUGIN_ROOT}/scripts/changelogger.mjs" $ARGUMENTS`
+!`node "${CLAUDE_PLUGIN_ROOT}/scripts/changelogger.mjs" --exit-zero $ARGUMENTS`
 
 Review the grouped output above, rewrite terse commit subjects into clear
 user-facing bullets, keep breaking changes prominent with migration notes, then
